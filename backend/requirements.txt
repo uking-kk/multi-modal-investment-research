@@ -1,0 +1,29 @@
+# 核心依赖
+fastapi==0.104.1
+uvicorn[standard]==0.23.2
+sqlalchemy==2.0.23
+pydantic==2.5.2
+pydantic-settings==2.1.0
+
+# 多模态处理
+transformers==4.36.2
+pillow==10.1.0
+opencv-python==4.8.1.78
+
+# RAG和向量库
+langchain==0.1.5
+langchain-openai==0.1.22
+faiss-cpu==1.7.2
+
+# 工具库
+python-multipart==0.0.6
+requests==2.31.0
+python-dotenv==1.0.0
+
+# 数据库
+# sqlite3 是Python标准库的一部分，不需要单独安装
+
+# 开发工具
+black==23.11.0
+flake8==6.1.0
+pytest==7.4.3

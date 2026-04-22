@@ -1,0 +1,11 @@
+# 核心依赖
+streamlit==1.28.2
+requests==2.31.0
+
+# 工具库
+numpy==1.24.4
+pandas==2.1.4
+
+# 开发工具
+black==23.11.0
+flake8==6.1.0
